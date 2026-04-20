@@ -1,6 +1,14 @@
 // Shared public defaults for open-source builds.
 // Real private endpoints belong in the ignored PrivateOverrides.xcconfig file.
 
+// Override these locally so the app can be signed with your own Apple account.
+REMODEX_DEVELOPMENT_TEAM = HR24WHR326
+REMODEX_BUNDLE_IDENTIFIER_PREFIX = com.emanueledipietro
+REMODEX_APP_BUNDLE_IDENTIFIER = $(REMODEX_BUNDLE_IDENTIFIER_PREFIX).Remodex
+REMODEX_MENU_BAR_BUNDLE_IDENTIFIER = $(REMODEX_BUNDLE_IDENTIFIER_PREFIX).RemodexMenuBar
+REMODEX_TEST_BUNDLE_IDENTIFIER = $(REMODEX_BUNDLE_IDENTIFIER_PREFIX).CodexMobileTests
+REMODEX_UI_TEST_BUNDLE_IDENTIFIER = $(REMODEX_BUNDLE_IDENTIFIER_PREFIX).CodexMobileUITests
+
 PHODEX_CHATGPT_CALLBACK_SCHEME = phodex
 PHODEX_DEFAULT_RELAY_URL =
 REVENUECAT_PUBLIC_API_KEY = appl_CgHnEgWVRFbTKruYphXzpXeGwIb

@@ -1,4 +1,6 @@
 // Copy this file to PrivateOverrides.xcconfig and keep the real values local.
 // Xcode will load the private file automatically when it exists.
 
+REMODEX_DEVELOPMENT_TEAM =
+REMODEX_BUNDLE_IDENTIFIER_PREFIX = com.example.remodex
 PHODEX_DEFAULT_RELAY_URL =
